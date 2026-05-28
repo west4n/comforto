@@ -1,0 +1,51 @@
+# Git
+.git
+.gitignore
+
+# Dependencies
+node_modules
+.pnpm-store
+.pnp
+.pnp.js
+.yarn
+.yarnrc
+
+# Next.js build output
+.next
+out
+dist
+build
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+test.env
+*.pem
+*.key
+*.crt
+
+# Local tooling / editor
+.DS_Store
+.idea
+.vscode
+.cursor
+.agents
+
+# Logs / reports
+*.log
+logs
+coverage
+test-results
+playwright-report
+blob-report
+playwright/.cache
+
+# Typescript cache
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Docker
+Dockerfile
+docker-compose.yml
+compose.yml
